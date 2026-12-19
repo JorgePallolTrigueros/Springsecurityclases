@@ -1,33 +1,21 @@
-HELP.md
 target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-
-### STS ###
-.apt_generated
+dist/
+.env
+.env.*
+!.env.example
+application-local.properties
+*.log
+*.mv.db
+*.trace.db
 .classpath
-.factorypath
 .project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
+.settings/
+.idea/
 .vscode/
+*.iml
+*.iws
+*.ipr
+.sts4-cache/
+nbproject/private/
+.DS_Store
+/src/main/resources/static/
